@@ -1,0 +1,64 @@
+{
+	"compiler": {
+		"version": "0.8.39+commit.ce47f2c8"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"name": "LogStr",
+				"type": "event"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/DzContract.sol": "FirstContract"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/DzContract.sol": {
+			"keccak256": "0x93b162677c7dc9f022656848af110a9711e25b592c7761bae2abef7d7691f758",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://0a6002f9728fd53fef816e1dd225da73cdcbc459f5f675b07aec5d13fc3573c2",
+				"dweb:/ipfs/QmVJz4KwqEeMC6gGdujWsYPA7pP8Ls4cXiiEkY5orgESQ9"
+			]
+		}
+	},
+	"version": 1
+}
