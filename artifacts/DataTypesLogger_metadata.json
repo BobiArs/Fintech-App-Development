@@ -1,0 +1,89 @@
+{
+	"compiler": {
+		"version": "0.8.39+commit.ce47f2c8"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "varName",
+						"type": "string"
+					},
+					{
+						"indexed": false,
+						"internalType": "int256",
+						"name": "val",
+						"type": "int256"
+					}
+				],
+				"name": "LogInt",
+				"type": "event"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "varName",
+						"type": "string"
+					},
+					{
+						"indexed": false,
+						"internalType": "uint256",
+						"name": "val",
+						"type": "uint256"
+					}
+				],
+				"name": "LogUint",
+				"type": "event"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/DataTypesOptimization.sol": "DataTypesLogger"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/DataTypesOptimization.sol": {
+			"keccak256": "0x5f31a477cdedeb1086a919fecdbc5ccc9b767f43af3f99aafc2591842a0da4a2",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://7db47d7b5d7b9eacb34e253cb471b5a394b045d7117c4ae551e00e0f785b11fa",
+				"dweb:/ipfs/Qmej1FtZbssG987shXRDiWCq4Y9nhaNhCEvaBaMCx4YLSf"
+			]
+		}
+	},
+	"version": 1
+}

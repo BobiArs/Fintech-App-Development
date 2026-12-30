@@ -1,0 +1,26 @@
+{
+  "DataTypesOptimization.sol": {
+    "__sources__": {
+      "DataTypesOptimization.sol": {
+        "content": "// SPDX-License-Identifier: MIT\r\npragma solidity ^0.8.39;\r\n\r\ncontract DataTypesLogger {\r\n    event VariableLogged(string variableName, string val);\r\n\r\n    constructor() {\r\n        int16 celsiusTemp = -15;\r\n        uint24 usersCount = 850000;\r\n        uint96 tokenBalance = 1000000000000000000000000000;\r\n        uint8 userAge = 24;\r\n        int8 userRat = -42;\r\n\r\n        emit VariableLogged(\"celsiusTemp\", \"-15\");\r\n        emit VariableLogged(\"usersCount\", \"850000\");\r\n        emit VariableLogged(\"tokenBalance\", \"1000000000000000000000000000\");\r\n        emit VariableLogged(\"userAge\", \"24\");\r\n        emit VariableLogged(\"userRating\", \"-42\");\r\n    }\r\n}",
+        "file": "DataTypesOptimization.sol"
+      }
+    }
+  },
+  "contracts/DataTypesOptimization.sol": {
+    "__sources__": {
+      "contracts/DataTypesOptimization.sol": {
+        "content": "// SPDX-License-Identifier: MIT\r\npragma solidity ^0.8.39;\r\n\r\n\r\n// Курс і розмірності ефіру. Змінні та типи даних. Перетворення типів. Числові, логічні типи.\r\ncontract DataTypesLogger {\r\n    event LogUint(string varName, uint256 val);\r\n    event LogInt(string varName, int256 val);\r\n\r\n    constructor() {\r\n        // 1. Збереження температури в градусах Цельсія, яка може бути від -50 до +150\r\n        int16 celsiusTemp = -15;\r\n        emit LogInt(\"celsiusTemp\", celsiusTemp);\r\n\r\n        // 2. К-ті користувачів - Максимум очікується до 1 000 000 користувачів.\r\n        uint24 userCount = 850_000;\r\n        emit LogUint(\"userCount\", userCount);\r\n\r\n        // 3. Баланс токенів - Баланс може бути дуже великий (до 10^27).\r\n        uint96 tokenBal = 1e27;\r\n        emit LogUint(\"tokenBal\", tokenBal);\r\n\r\n        // 4. Вік користувача - від 0 до 130\r\n        uint8 userAge = 24;\r\n        emit LogUint(\"userAge\", userAge);\r\n\r\n        // 5. Рейтинг (може бути негативний) - від -100 до +100\r\n        int8 userRat = -42;\r\n        emit LogInt(\"userRat\", userRat);\r\n    }\r\n}",
+        "file": "contracts/DataTypesOptimization.sol"
+      }
+    }
+  },
+  "contracts/EtherUnitsAndGas.sol": {
+    "__sources__": {
+      "contracts/EtherUnitsAndGas.sol": {
+        "content": "// SPDX-License-Identifier: MIT\r\npragma solidity ^0.8.39;\r\n\r\n// Розмірності ефіру та ціна газу\r\ncontract EtherUnitsAndGas {\r\n    event LogEtherUnit(string unitName, uint256 valueInWei);\r\n    event LogGasPrice(string label, uint256 gasPriceInWei);\r\n\r\n    constructor() {\r\n        // Всі розмірності ефіру від wei до ETH та їх логування, виведення... ↓\r\n        \r\n        // 1\r\n        uint256 oneWei = 1 wei;\r\n        emit LogEtherUnit(\"1 wei\", oneWei);\r\n\r\n        // 10^3\r\n        uint256 oneKwei = 1e3 wei;\r\n        emit LogEtherUnit(\"1 kwei\", oneKwei);\r\n\r\n        // 10^6\r\n        uint256 oneMwei = 1e6 wei;\r\n        emit LogEtherUnit(\"1 mwei\", oneMwei);\r\n\r\n        // 10^9\r\n        uint256 oneGwei = 1 gwei;\r\n        emit LogEtherUnit(\"1 gwei\", oneGwei);\r\n\r\n        // 10^12 (microeth)\r\n        uint256 oneSzabo = 1e12 wei;\r\n        emit LogEtherUnit(\"1 szabo\", oneSzabo);\r\n\r\n        // 10^15 (millieth)\r\n        uint256 oneFinney = 1e15 wei;\r\n        emit LogEtherUnit(\"1 finney\", oneFinney);\r\n\r\n        // 10^18\r\n        uint256 oneEther = 1 ether;\r\n        emit LogEtherUnit(\"1 ether\", oneEther);\r\n    \r\n        // -----------------------------------------------------------------------------\r\n\r\n        // tx.gasprice - коли робиться деплой, у логах під  значенням 1000000000000000000 (1 ether) з'явиться ціна газу\r\n        uint256 currGasPrice = tx.gasprice;\r\n        emit LogGasPrice(\"Curr wei\", currGasPrice);\r\n    }\r\n}",
+        "file": "contracts/EtherUnitsAndGas.sol"
+      }
+    }
+  }
+}

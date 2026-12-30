@@ -1,0 +1,89 @@
+{
+	"compiler": {
+		"version": "0.8.39+commit.ce47f2c8"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "unitName",
+						"type": "string"
+					},
+					{
+						"indexed": false,
+						"internalType": "uint256",
+						"name": "valueInWei",
+						"type": "uint256"
+					}
+				],
+				"name": "LogEtherUnit",
+				"type": "event"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "label",
+						"type": "string"
+					},
+					{
+						"indexed": false,
+						"internalType": "uint256",
+						"name": "gasPriceInWei",
+						"type": "uint256"
+					}
+				],
+				"name": "LogGasPrice",
+				"type": "event"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/EtherUnitsAndGas.sol": "EtherUnitsAndGas"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/EtherUnitsAndGas.sol": {
+			"keccak256": "0x275f42c304160ffa7a39b9f9f8cc117471f523ad4c3d48ccb19edbbc7ccd679b",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://c80a430de28faabc916f94702ad068162f6dabca6004d6bacc6e5bcfa930bcfa",
+				"dweb:/ipfs/QmeKg2UumarYaDarvoNDt2me5pXvNCHh3DTVo4k5Bj3hNu"
+			]
+		}
+	},
+	"version": 1
+}
